@@ -1,7 +1,7 @@
 # Forecasting BBCA Stock Price with RNN, LSTM and GRU
 
-Deep Learning GSLC project
-Author: Nicholas Leonid, NIM 2802394595
+Deep Learning
+Author: Nicholas Leonid
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/<your-username>/bbca-lstm-forecasting/blob/main/notebooks/bbca_rnn_lstm_gru.ipynb)
 
